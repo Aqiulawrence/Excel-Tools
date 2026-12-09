@@ -10,8 +10,8 @@ import zipfile
 import winreg
 import msvcrt
 
-VERSION = "v3.7.10"
-SERVER_URL = "http://www.wublog.site/update"
+VERSION = "v3.7.11"
+SERVER_URL = "http://8.138.168.34:8000/update"
 APP_NAME = "Excel-Tools"
 UPDATE_ZIP = "update.zip"
 
@@ -59,7 +59,7 @@ def check_update():
 
 def download_file(url, path):
     headers = {
-        'Referer': 'www.wublog.site'
+        'Referer': 'http://8.138.168.34:8000/'
     }
     resp = requests.get(url, stream=True, headers=headers, timeout=60)
     with open(path, 'wb') as f:

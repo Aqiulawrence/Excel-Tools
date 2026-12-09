@@ -7,7 +7,7 @@ from time import monotonic
 
 import requests
 
-SERVER_URL = "http://www.wublog.site/usage"
+SERVER_URL = "http://8.138.168.34:8000/usage"
 
 
 class UsageReporter:

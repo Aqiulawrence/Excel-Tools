@@ -11,7 +11,7 @@ app = Flask(__name__)
 
 VERSION_FILE = Path(__file__).with_name('version.txt')
 TOKEN_FILE = Path(__file__).with_name('release_token.txt')
-UPDATE_URL = "https://origin.wublog.site/dist.zip"
+UPDATE_URL = "https://wublog-1328523094.cos.ap-guangzhou.myqcloud.com/dist.zip"
 UPLOAD_DIR = Path(__file__).with_name('uploads')
 DEVELOPER_DEVICE = 'DESKTOP-56FFO6L'
 
@@ -98,4 +98,4 @@ def usage():
 
 
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=80)
+    app.run(host='0.0.0.0', port=8000)
